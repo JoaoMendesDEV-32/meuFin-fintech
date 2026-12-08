@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Painel financeiro pessoal meuFin">
+<title>meuFin | Visão geral</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<a class="brand" href="#inicio"><span class="brand-icon">m</span>meu<span>Fin</span></a>
+<p class="menu-label">MENU PRINCIPAL</p>
+<nav>
+<a class="active" href="#inicio">⌂　Visão geral</a>
+<a href="#movimentacoes">▤　Movimentações</a>
+<a href="#receitas">↗　Receitas</a>
+<a href="#despesas">↙　Despesas</a>
+<a href="#metas">◎　Minhas metas</a>
+</nav>
+<div class="tip"><b>✦ Dica do dia</b><p>Pequenos registros ajudam você a entender melhor para onde seu dinheiro está indo.</p></div>
+</aside>
+<main id="inicio">
+<header><div><small>ÁREA FINANCEIRA</small><h1>Visão geral</h1></div><div class="profile"><span class="avatar">JV</span><span><b>João Vitor</b><small>Minha conta</small></span></div></header>
+<div class="content">
+<section class="welcome"><div><small>Terça-feira, 08 de dezembro de 2026</small><h2>Olá, João! 👋</h2><p>Aqui está um resumo das suas finanças.</p></div><a class="primary" href="#novo-lancamento">＋ Nova movimentação</a></section>
+<section class="stats">
+<article class="stat featured"><div class="stat-head">Saldo disponível <span>▣</span></div><strong>R$ 8.450,90</strong><small class="positive">↑ 8,2% em relação ao mês passado</small></article>
+<article class="stat"><div class="stat-head">Receitas do mês <span class="green">↗</span></div><strong>R$ 5.800,00</strong><small>Salário e outras entradas</small></article>
+<article class="stat"><div class="stat-head">Despesas do mês <span class="red">↙</span></div><strong>R$ 2.150,10</strong><small>Compras, contas e serviços</small></article>
+<article class="stat"><div class="stat-head">Meta mensal <span class="blue">◎</span></div><strong>72%</strong><div class="progress"><i style="width:72%"></i></div><small>Do objetivo de economia</small></article>
+</section>
+<section class="middle">
+<article class="panel"><div class="panel-heading"><div><h3>Entradas e saídas</h3><p>Acompanhe suas movimentações nos últimos meses.</p></div><span class="filter">Últimos 6 meses⌄</span></div><div class="legend"><span><i class="dot green-bg"></i>Receitas</span><span><i class="dot gray-bg"></i>Despesas</span></div>
+<div class="chart"><div class="axis"><span>6 mil</span><span>4 mil</span><span>2 mil</span><span>0</span></div><div class="bars">
+<div class="bar-group"><i class="income" style="height:66%"></i><i class="expense" style="height:31%"></i><small>Jul</small></div><div class="bar-group"><i class="income" style="height:76%"></i><i class="expense" style="height:42%"></i><small>Ago</small></div><div class="bar-group"><i class="income" style="height:59%"></i><i class="expense" style="height:34%"></i><small>Set</small></div><div class="bar-group"><i class="income" style="height:84%"></i><i class="expense" style="height:39%"></i><small>Out</small></div><div class="bar-group"><i class="income" style="height:73%"></i><i class="expense" style="height:48%"></i><small>Nov</small></div><div class="bar-group"><i class="income" style="height:91%"></i><i class="expense" style="height:36%"></i><small>Dez</small></div>
+</div></div></article>
+<article class="panel goal" id="metas"><div class="panel-heading"><div><h3>Meta em destaque</h3><p>Seu próximo objetivo</p></div><span class="pill">Em andamento</span></div><div class="goal-art">✈</div><h4>Viagem de férias</h4><p>Guardar dinheiro para viajar no próximo ano.</p><div class="goal-values"><span>Valor guardado<br><b>R$ 3.600,00</b></span><b class="positive">72%</b></div><div class="progress"><i style="width:72%"></i></div><div class="goal-values muted"><small>R$ 0</small><small>Meta: R$ 5.000</small></div><a class="outline" href="#metas">Ver minha meta</a></article>
+</section>
+<section class="bottom">
+<article class="panel" id="movimentacoes"><div class="panel-heading"><div><h3>Movimentações recentes</h3><p>Últimos registros da sua conta.</p></div><a class="link" href="#movimentacoes">Ver todas</a></div><div class="table-wrap"><table><thead><tr><th>Descrição</th><th>Categoria</th><th>Data</th><th>Valor</th></tr></thead><tbody>
+<tr><td><b><span class="transaction up">↗</span> Salário</b></td><td>Trabalho</td><td>05 dez, 2026</td><td class="positive">+ R$ 4.500,00</td></tr>
+<tr><td><b><span class="transaction down">↙</span> Supermercado</b></td><td>Alimentação</td><td>04 dez, 2026</td><td class="negative">- R$ 380,50</td></tr>
+<tr><td><b><span class="transaction down">↙</span> Internet</b></td><td>Moradia</td><td>03 dez, 2026</td><td class="negative">- R$ 99,90</td></tr>
+<tr><td><b><span class="transaction up">↗</span> Freelance</b></td><td>Extra</td><td>02 dez, 2026</td><td class="positive">+ R$ 450,00</td></tr>
+</tbody></table></div></article>
+<article class="panel quick" id="novo-lancamento"><h3>Acesso rápido</h3><p>O que você deseja fazer?</p><a href="#receitas"><span class="quick-icon green">↗</span><span><b>Adicionar receita</b><small>Registre um valor recebido</small></span>→</a><a href="#despesas"><span class="quick-icon red">↙</span><span><b>Adicionar despesa</b><small>Registre um gasto realizado</small></span>→</a><a href="#metas"><span class="quick-icon blue">◎</span><span><b>Criar uma meta</b><small>Planeje seu próximo objetivo</small></span>→</a><div class="quick-tip"><b>DICA MEUFIN</b><p>Atualize seus registros sempre que fizer uma movimentação para manter seu saldo organizado.</p></div></article>
+</section>
+<footer>meuFin · Organize hoje, planeje o amanhã.</footer>
+</div>
+</main>
+</div>
+</body>
+</html>
